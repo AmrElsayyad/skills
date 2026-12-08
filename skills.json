@@ -2,5 +2,12 @@
   "name": "opencode-skills",
   "version": "1.0.0",
   "description": "Installable skills for OpenCode",
-  "skills": []
+  "skills": [
+    {
+      "name": "hello-world",
+      "version": "1.0.0",
+      "description": "A template hello-world skill for OpenCode",
+      "path": "skills/hello-world/SKILL.md"
+    }
+  ]
 }
